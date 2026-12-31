@@ -1,3 +1,4 @@
+import { plans } from '../plans/index.ts'
 import { isDeepStrictEqual } from 'node:util'
 import { createHash } from 'node:crypto'
 import { lstatSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
@@ -24,7 +25,7 @@ for (const entry of entries) {
   const raw = readFileSync(manifestPath)
   const parsed = JSON.parse(raw.toString('utf8').replace(/^\uFEFF/, ''))
   const plugin = bundle(parsed)
-  if (parsed.schemaVersion !== 1 || ['chatgpt', 'antigravity'].includes(plugin.id)) throw Error('Invalid template ' + entry.name)
+  if (parsed.schemaVersion !== 1 || Object.hasOwn(plans, plugin.id)) throw Error('Invalid template ' + entry.name)
   for (const field of Object.keys(parsed)) {
     const value = field === 'homepage' ? new URL(parsed.homepage).href : parsed[field]
     if (!Object.hasOwn(plugin, field) || !isDeepStrictEqual(value, plugin[field])) {
