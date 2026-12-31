@@ -1,0 +1,13 @@
+{
+  "name": "cete-plugins",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "repository": "https://github.com/ZzimaR/cete-plugins",
+  "scripts": {
+    "market:build": "node scripts/market.mjs",
+    "market:check": "node scripts/market.mjs --check",
+    "verify": "node scripts/market.mjs --check && tsc --noEmit && node --test test/*.test.ts"
+  }
+}

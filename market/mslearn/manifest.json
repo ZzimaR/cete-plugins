@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "mslearn",
+  "name": "Microsoft Learn",
+  "version": "1.0.0",
+  "description": "Search Microsoft documentation and code samples. 搜索微软官方文档与代码示例。",
+  "author": "Cete",
+  "icon": {
+    "symbol": "search",
+    "color": "#3973ed"
+  },
+  "services": [
+    {
+      "id": "mslearn",
+      "url": "https://learn.microsoft.com/api/mcp"
+    }
+  ],
+  "skills": [],
+  "agents": []
+}

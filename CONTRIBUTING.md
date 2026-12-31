@@ -1,0 +1,25 @@
+# Contributing / 参与贡献
+
+Use Node.js 24 and pnpm 11. Work in the official checkout under Cete so the compiler and catalog use the desktop app's public contracts and actual manifest validator. For an existing Cete clone, first run `git submodule update --init apps/desktop/official`. Create your plugin branch inside the submodule.
+
+```sh
+git clone --recurse-submodules https://github.com/ZzimaR/cete.git
+cd cete
+pnpm install --frozen-lockfile
+cd apps/desktop/official
+git switch -c feat/my-plugin
+pnpm run market:build
+pnpm run verify
+```
+
+- **Templates** belong in `market/<id>/manifest.json`. Start with [DeepWiki](market/deepwiki/manifest.json) or [Review notes](market/review_notes/manifest.json). Use schema version 1, a unique stable ID, a higher x.y.z version for every change and a bilingual description. Never include tokens, grants, personal paths or embedded code. Regenerate the index and commit it with the manifest. Test with a local folder source before submitting. Merging to main updates the public catalog.
+- **Preinstalled adapters** live in `plans/` and implement [SDK v1](plans/sdk.ts). Keep I/O in the host. Only use public contracts, documented model types and the injected request, catalog or profile functions. Add fixture tests and review the desktop diff before advancing the submodule pointer. These modules run as trusted application code. The import test helps catch accidental dependencies and provides no sandbox.
+- CI checks against a pinned Cete commit. Update that pin deliberately when adopting a new SDK. Include behavior, compatibility, new network destinations or program arguments and checks in the pull request. Use a short bilingual title. Never use paid accounts or personal data in tests.
+
+## 简体中文
+
+使用 Node.js 24 和 pnpm 11。在 Cete 的 `apps/desktop/official` 子模块中开发，复用桌面端的公共类型和清单校验器。已有克隆先在主仓库执行 `git submodule update --init apps/desktop/official`，再按上方命令安装依赖，在子模块内新建分支。
+
+- **市场模板**放到 `market/<id>/manifest.json`。参考 [DeepWiki](market/deepwiki/manifest.json) 或[审查笔记](market/review_notes/manifest.json)。使用 v1 清单、唯一且稳定的 ID 和中英文说明。每次修改提高三段式版本号。禁止提交令牌、授权、个人路径和内嵌代码。重新生成索引并与清单一起提交，先使用本地文件夹市场测试。合入主分支后公开索引即更新。
+- **预装适配器**放在 `plans/`，实现 [SDK v1](plans/sdk.ts)。文件、进程和网络权限由宿主管理。只使用公开契约、模型类型和注入的请求、模型目录及存储接口。添加模拟测试，主仓库审核改动后更新子模块指针。适配器作为受信任的应用代码运行，导入检查用于发现意外依赖，不能提供运行隔离。
+- CI 固定到特定的 Cete 提交，升级 SDK 时按需调整。PR 使用简短的双语标题，说明行为、兼容性、新增网络地址或程序参数及检查结果。测试禁止使用付费账号或个人数据。

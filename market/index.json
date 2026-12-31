@@ -1,0 +1,120 @@
+[
+  {
+    "id": "atelier_theme",
+    "name": "Atelier Forest · 松林主题包",
+    "version": "1.0.0",
+    "description": "Pure-JSON light/dark forest theme and quick /brief & /checklist slash commands. 纯 JSON 松林明暗主题与快捷斜杠命令。",
+    "author": "Cete",
+    "icon": {
+      "symbol": "sparkle",
+      "color": "#1f6f54"
+    },
+    "sha256": "422430354155e2bc0cc25bd414da4188dcbe7caad0fa8b7299c0a67b8858421a"
+  },
+  {
+    "id": "deepwiki",
+    "name": "DeepWiki",
+    "version": "1.0.0",
+    "description": "Explore public repositories and ask about their architecture. 查阅公开仓库的文档，了解代码架构。",
+    "author": "Cete",
+    "icon": {
+      "symbol": "book",
+      "color": "#3973ed"
+    },
+    "sha256": "3ce80cfc42af92f4a606bbd5746d0ffbd8792d1518c0525961570f6603ecb4c8"
+  },
+  {
+    "id": "filesystem_mcp",
+    "name": "Filesystem MCP · 文件服务",
+    "version": "1.0.0",
+    "description": "Standard MCP filesystem server over stdio via npx. 通过标准 MCP 协议安全访问指定目录。",
+    "author": "Cete",
+    "platforms": [
+      "win32",
+      "darwin",
+      "linux"
+    ],
+    "icon": {
+      "symbol": "folder",
+      "color": "#1f845a"
+    },
+    "sha256": "d0c533ce753643260d670597085546ffc3ea6fa20961fbdd1bb26e671456dcf4"
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "version": "1.0.0",
+    "description": "Read repositories, issues and pull requests with a fine-grained personal access token. 使用细粒度个人访问令牌只读查询仓库、议题和拉取请求。",
+    "author": "Cete",
+    "icon": {
+      "symbol": "gitBranch",
+      "color": "#3973ed"
+    },
+    "sha256": "33bc81c52f3a694cbf02f65982e3e503b26919e85fcdacedfc23e4944e3813c8"
+  },
+  {
+    "id": "linear",
+    "name": "Linear",
+    "version": "1.0.0",
+    "description": "Read issues and project progress with a read-only Linear API key. 使用只读 Linear API 密钥查询任务和项目进度。",
+    "author": "Cete",
+    "icon": {
+      "symbol": "layers",
+      "color": "#3973ed"
+    },
+    "sha256": "110508749738532b90f4a19c951a96ac41329a8f74dfacc2bd12fe37bb5b60d0"
+  },
+  {
+    "id": "mslearn",
+    "name": "Microsoft Learn",
+    "version": "1.0.0",
+    "description": "Search Microsoft documentation and code samples. 搜索微软官方文档与代码示例。",
+    "author": "Cete",
+    "icon": {
+      "symbol": "search",
+      "color": "#3973ed"
+    },
+    "sha256": "2340c2c5496fce488ebd63e25542e04c2c385e456be5d542da6ba31bedda2cb2"
+  },
+  {
+    "id": "opencode_acp",
+    "name": "OpenCode (ACP)",
+    "version": "1.0.0",
+    "description": "Connect local OpenCode over the standard ACP protocol. 通过标准 ACP 协议连接本机 OpenCode 模型引擎。",
+    "author": "Cete",
+    "platforms": [
+      "win32",
+      "darwin",
+      "linux"
+    ],
+    "icon": {
+      "symbol": "terminal",
+      "color": "#5e4db2"
+    },
+    "sha256": "352e586059df305042b6db6078605d13149444c3633da27509f8edaa82399124"
+  },
+  {
+    "id": "openrouter",
+    "name": "OpenRouter",
+    "version": "1.0.0",
+    "description": "One-click OpenRouter API preset with curated models and context limits. 一键连接 OpenRouter 模型聚合接口。",
+    "author": "Cete",
+    "icon": {
+      "symbol": "globe",
+      "color": "#206a83"
+    },
+    "sha256": "383e8bdedec9763266b132afc493cb06287ea3d3dc34b1de887d0d4a0d5ed8ac"
+  },
+  {
+    "id": "review_notes",
+    "name": "Review notes · 审查笔记",
+    "version": "1.1.0",
+    "description": "Turns review findings into a short report ordered by severity. 把审查发现整理成按严重程度排列的简短报告。",
+    "author": "Cete",
+    "icon": {
+      "symbol": "book",
+      "color": "#0c66e4"
+    },
+    "sha256": "846a27206ce79cb09b0da1be9149f961bd00a9411f3499b1e70bc41a7c3a601b"
+  }
+]
