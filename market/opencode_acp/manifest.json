@@ -3,7 +3,12 @@
   "id": "opencode_acp",
   "name": "OpenCode (ACP)",
   "version": "1.0.0",
-  "description": "Connect local OpenCode over the standard ACP protocol. 通过标准 ACP 协议连接本机 OpenCode 模型引擎。",
+  "description": "Connect to OpenCode on this computer using ACP.",
+  "locales": {
+    "zh": {
+      "description": "通过 ACP 连接本机的 OpenCode。"
+    }
+  },
   "author": "Cete",
   "homepage": "https://opencode.ai",
   "platforms": ["win32", "darwin", "linux"],

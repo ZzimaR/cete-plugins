@@ -3,7 +3,12 @@
   "id": "deepwiki",
   "name": "DeepWiki",
   "version": "1.0.0",
-  "description": "Explore public repositories and ask about their architecture. 查阅公开仓库的文档，了解代码架构。",
+  "description": "Explore public repositories and ask how the code works.",
+  "locales": {
+    "zh": {
+      "description": "浏览公开仓库的文档，了解代码如何运行。"
+    }
+  },
   "author": "Cete",
   "icon": {
     "symbol": "book",

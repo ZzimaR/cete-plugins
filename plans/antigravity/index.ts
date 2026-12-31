@@ -41,7 +41,7 @@ export function antigravityWindows(response: unknown): QuotaWindow[] | undefined
 }
 
 export const antigravity = {
-  apiVersion: 1, id: 'antigravity', version: '3.0.0', quotaSource: 'antigravity',
+  apiVersion: 1, id: 'antigravity', version: '1.0.0', quotaSource: 'antigravity',
   quota: antigravityWindows,
   models: parseAntigravityModels,
   needsLogin: (text: string) => authFailurePattern.test(text),

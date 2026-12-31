@@ -1,9 +1,15 @@
 {
   "schemaVersion": 1,
   "id": "filesystem_mcp",
-  "name": "Filesystem MCP · 文件服务",
+  "name": "Filesystem MCP",
   "version": "1.0.0",
-  "description": "Standard MCP filesystem server over stdio via npx. 通过标准 MCP 协议安全访问指定目录。",
+  "description": "Access files in a chosen folder through a local MCP server.",
+  "locales": {
+    "zh": {
+      "name": "文件服务 MCP",
+      "description": "通过本机 MCP 服务访问指定文件夹中的文件。"
+    }
+  },
   "author": "Cete",
   "homepage": "https://modelcontextprotocol.io",
   "platforms": ["win32", "darwin", "linux"],

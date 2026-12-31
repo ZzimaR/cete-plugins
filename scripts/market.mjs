@@ -36,12 +36,18 @@ for (const entry of entries) {
   if (plugin.id !== entry.name) {
     throw new Error(`Directory "${entry.name}" does not match manifest id "${plugin.id}"`)
   }
+  const chinese = plugin.locales?.zh
+  if (!plugin.description || !chinese?.description || !/\p{Script=Han}/u.test(chinese.description) ||
+      /\p{Script=Han}/u.test(plugin.name + plugin.description)) {
+    throw Error('Keep English and Chinese catalog text separate in ' + entry.name)
+  }
   const sha256 = createHash('sha256').update(raw).digest('hex')
   items.push({
     id: plugin.id,
     name: plugin.name,
     version: plugin.version,
     ...(plugin.description ? { description: plugin.description } : {}),
+    ...(plugin.locales ? { locales: plugin.locales } : {}),
     ...(plugin.author ? { author: plugin.author } : {}),
     ...(plugin.platforms ? { platforms: plugin.platforms } : {}),
     ...(plugin.icon ? { icon: plugin.icon } : {}),

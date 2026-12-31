@@ -1,33 +1,50 @@
 [
   {
     "id": "atelier_theme",
-    "name": "Atelier Forest · 松林主题包",
+    "name": "Atelier Forest",
     "version": "1.0.0",
-    "description": "Pure-JSON light/dark forest theme and quick /brief & /checklist slash commands. 纯 JSON 松林明暗主题与快捷斜杠命令。",
+    "description": "Use a light or dark forest theme and the /brief and /checklist commands.",
+    "locales": {
+      "zh": {
+        "name": "松林主题包",
+        "description": "切换松林浅色或深色主题，使用 /brief 和 /checklist 快捷命令。"
+      }
+    },
     "author": "Cete",
     "icon": {
       "symbol": "sparkle",
       "color": "#1f6f54"
     },
-    "sha256": "422430354155e2bc0cc25bd414da4188dcbe7caad0fa8b7299c0a67b8858421a"
+    "sha256": "2f53b5d3d1c323236c0d8a3f58824fb35734cf946fff41ad5ba7463db6392683"
   },
   {
     "id": "deepwiki",
     "name": "DeepWiki",
     "version": "1.0.0",
-    "description": "Explore public repositories and ask about their architecture. 查阅公开仓库的文档，了解代码架构。",
+    "description": "Explore public repositories and ask how the code works.",
+    "locales": {
+      "zh": {
+        "description": "浏览公开仓库的文档，了解代码如何运行。"
+      }
+    },
     "author": "Cete",
     "icon": {
       "symbol": "book",
       "color": "#3973ed"
     },
-    "sha256": "3ce80cfc42af92f4a606bbd5746d0ffbd8792d1518c0525961570f6603ecb4c8"
+    "sha256": "1a5ff7d0006b9cbde9b877cf41591930a72b9425cf15cb7a2691e3db9c8468e5"
   },
   {
     "id": "filesystem_mcp",
-    "name": "Filesystem MCP · 文件服务",
+    "name": "Filesystem MCP",
     "version": "1.0.0",
-    "description": "Standard MCP filesystem server over stdio via npx. 通过标准 MCP 协议安全访问指定目录。",
+    "description": "Access files in a chosen folder through a local MCP server.",
+    "locales": {
+      "zh": {
+        "name": "文件服务 MCP",
+        "description": "通过本机 MCP 服务访问指定文件夹中的文件。"
+      }
+    },
     "author": "Cete",
     "platforms": [
       "win32",
@@ -38,49 +55,69 @@
       "symbol": "folder",
       "color": "#1f845a"
     },
-    "sha256": "d0c533ce753643260d670597085546ffc3ea6fa20961fbdd1bb26e671456dcf4"
+    "sha256": "2075b9196174c93c8126632b6dbeff2d428bdca50678a50621aad21d23d98427"
   },
   {
     "id": "github",
     "name": "GitHub",
     "version": "1.0.0",
-    "description": "Read repositories, issues and pull requests with a fine-grained personal access token. 使用细粒度个人访问令牌只读查询仓库、议题和拉取请求。",
+    "description": "Read repositories, issues and pull requests with a fine-grained access token.",
+    "locales": {
+      "zh": {
+        "description": "使用细粒度访问令牌只读查询仓库、议题和拉取请求。"
+      }
+    },
     "author": "Cete",
     "icon": {
       "symbol": "gitBranch",
       "color": "#3973ed"
     },
-    "sha256": "33bc81c52f3a694cbf02f65982e3e503b26919e85fcdacedfc23e4944e3813c8"
+    "sha256": "b6faee754fa5d41d803119b57fecc6f2fea964ffc27fb0d97959dc23d2c04f87"
   },
   {
     "id": "linear",
     "name": "Linear",
     "version": "1.0.0",
-    "description": "Read issues and project progress with a read-only Linear API key. 使用只读 Linear API 密钥查询任务和项目进度。",
+    "description": "Check issues and project progress with a read-only Linear API key.",
+    "locales": {
+      "zh": {
+        "description": "使用只读 Linear API 密钥查询任务和项目进度。"
+      }
+    },
     "author": "Cete",
     "icon": {
       "symbol": "layers",
       "color": "#3973ed"
     },
-    "sha256": "110508749738532b90f4a19c951a96ac41329a8f74dfacc2bd12fe37bb5b60d0"
+    "sha256": "e569838851d0fb0bf04257f2fc57ea5b623dfb384404e321a67ea91e5d8b0d75"
   },
   {
     "id": "mslearn",
     "name": "Microsoft Learn",
     "version": "1.0.0",
-    "description": "Search Microsoft documentation and code samples. 搜索微软官方文档与代码示例。",
+    "description": "Search Microsoft documentation and code samples.",
+    "locales": {
+      "zh": {
+        "description": "搜索微软官方文档与代码示例。"
+      }
+    },
     "author": "Cete",
     "icon": {
       "symbol": "search",
       "color": "#3973ed"
     },
-    "sha256": "2340c2c5496fce488ebd63e25542e04c2c385e456be5d542da6ba31bedda2cb2"
+    "sha256": "e90a2d8e1a87bc088944f0dfd19d5639c9b6af819b67e2e35e262bef764ae7b3"
   },
   {
     "id": "opencode_acp",
     "name": "OpenCode (ACP)",
     "version": "1.0.0",
-    "description": "Connect local OpenCode over the standard ACP protocol. 通过标准 ACP 协议连接本机 OpenCode 模型引擎。",
+    "description": "Connect to OpenCode on this computer using ACP.",
+    "locales": {
+      "zh": {
+        "description": "通过 ACP 连接本机的 OpenCode。"
+      }
+    },
     "author": "Cete",
     "platforms": [
       "win32",
@@ -91,30 +128,41 @@
       "symbol": "terminal",
       "color": "#5e4db2"
     },
-    "sha256": "352e586059df305042b6db6078605d13149444c3633da27509f8edaa82399124"
+    "sha256": "49d263c4a86b3fce97104079a00d5aeaf2d08823382fe3d7a5080221d6f6204e"
   },
   {
     "id": "openrouter",
     "name": "OpenRouter",
     "version": "1.0.0",
-    "description": "One-click OpenRouter API preset with curated models and context limits. 一键连接 OpenRouter 模型聚合接口。",
+    "description": "Set up OpenRouter with model presets and context limits.",
+    "locales": {
+      "zh": {
+        "description": "使用预设模型和上下文上限配置 OpenRouter。"
+      }
+    },
     "author": "Cete",
     "icon": {
       "symbol": "globe",
       "color": "#206a83"
     },
-    "sha256": "383e8bdedec9763266b132afc493cb06287ea3d3dc34b1de887d0d4a0d5ed8ac"
+    "sha256": "8472a179c5765255690fa5f6a72c8a86466d5d0f53f7b135df4b508210c26a48"
   },
   {
     "id": "review_notes",
-    "name": "Review notes · 审查笔记",
-    "version": "1.1.0",
-    "description": "Turns review findings into a short report ordered by severity. 把审查发现整理成按严重程度排列的简短报告。",
+    "name": "Review notes",
+    "version": "1.0.0",
+    "description": "Turn review findings into a short report ordered by severity.",
+    "locales": {
+      "zh": {
+        "name": "审查笔记",
+        "description": "将审查结果整理成按严重程度排序的简短报告。"
+      }
+    },
     "author": "Cete",
     "icon": {
       "symbol": "book",
       "color": "#0c66e4"
     },
-    "sha256": "846a27206ce79cb09b0da1be9149f961bd00a9411f3499b1e70bc41a7c3a601b"
+    "sha256": "363470a8c72e3d54e974df39245e5f79967f615112878ed575547f02b0ad0f6e"
   }
 ]
