@@ -3,7 +3,12 @@
   "id": "github",
   "name": "GitHub",
   "version": "1.0.0",
-  "description": "Read repositories, issues and pull requests with a fine-grained personal access token. 使用细粒度个人访问令牌只读查询仓库、议题和拉取请求。",
+  "description": "Read repositories, issues and pull requests with a fine-grained access token.",
+  "locales": {
+    "zh": {
+      "description": "使用细粒度访问令牌只读查询仓库、议题和拉取请求。"
+    }
+  },
   "author": "Cete",
   "icon": {
     "symbol": "gitBranch",

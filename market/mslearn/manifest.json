@@ -3,7 +3,12 @@
   "id": "mslearn",
   "name": "Microsoft Learn",
   "version": "1.0.0",
-  "description": "Search Microsoft documentation and code samples. 搜索微软官方文档与代码示例。",
+  "description": "Search Microsoft documentation and code samples.",
+  "locales": {
+    "zh": {
+      "description": "搜索微软官方文档与代码示例。"
+    }
+  },
   "author": "Cete",
   "icon": {
     "symbol": "search",

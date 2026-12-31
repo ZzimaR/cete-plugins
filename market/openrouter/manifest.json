@@ -3,7 +3,12 @@
   "id": "openrouter",
   "name": "OpenRouter",
   "version": "1.0.0",
-  "description": "One-click OpenRouter API preset with curated models and context limits. 一键连接 OpenRouter 模型聚合接口。",
+  "description": "Set up OpenRouter with model presets and context limits.",
+  "locales": {
+    "zh": {
+      "description": "使用预设模型和上下文上限配置 OpenRouter。"
+    }
+  },
   "author": "Cete",
   "homepage": "https://openrouter.ai",
   "icon": {

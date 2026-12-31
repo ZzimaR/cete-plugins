@@ -2,6 +2,8 @@
 
 [简体中文](#简体中文) · [Cete](https://github.com/ZzimaR/cete) · [Catalog](market/index.json) · [Contributing](CONTRIBUTING.md)
 
+[Preview the marketplace](docs/marketplace-en.png)
+
 Open **Plugins → Marketplace** in Cete, review a template and confirm installation. For MCP, test the service, choose the tools and agents, then save and enable. A template never authorizes an operation. Review each request before it runs. Arguments go to the service and results can reach your model.
 
 | Template | Use | Setup |
@@ -21,6 +23,8 @@ Enter secrets only in Cete's credential fields. A local program runs as your OS 
 [ChatGPT](plans/chatgpt) and [Antigravity](plans/antigravity) are signed packages downloaded on demand. See the [UI SDK and publishing guide](plans/README.md). In a compatible Cete release, choose **Plugins → Marketplace**, open the plan, select **Install**, then sign in or connect. Installation recognizes existing profile files. Disconnect or sign out of all accounts to uninstall. Each package supplies its own sign-in flow, models, localized text, logo and animated quota badge. The online template index distributes JSON only.
 
 ## 简体中文
+
+[预览插件市场](docs/marketplace-zh.png)
 
 在 Cete 的「插件 → 插件市场」查看清单并确认安装。MCP 服务要先测试，再选择工具和智能体，最后保存并启用。安装清单不会授予操作权限，每次调用仍需确认。参数会发送给服务，返回值可能进入所选模型。
 

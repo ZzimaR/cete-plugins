@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: ZzimaR/cete
-          ref: 627980a3dd3afc70f15d9d83fe95e2fb40e8729c
+          ref: 29d2614c23c2d0b3bac4e6acaf09890c88db8e97
           persist-credentials: false
       - uses: pnpm/action-setup@v4
         with:

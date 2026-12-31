@@ -3,7 +3,12 @@
   "id": "linear",
   "name": "Linear",
   "version": "1.0.0",
-  "description": "Read issues and project progress with a read-only Linear API key. 使用只读 Linear API 密钥查询任务和项目进度。",
+  "description": "Check issues and project progress with a read-only Linear API key.",
+  "locales": {
+    "zh": {
+      "description": "使用只读 Linear API 密钥查询任务和项目进度。"
+    }
+  },
   "author": "Cete",
   "icon": {
     "symbol": "layers",
