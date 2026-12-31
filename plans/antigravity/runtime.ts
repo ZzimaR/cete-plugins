@@ -8,6 +8,7 @@ import copy from './copy.json' with { type: 'json' }
 
 const { apiVersion, id, version, quotaSource } = antigravity
 export const manifest = {
+  views: ['page', 'panel', 'dialog'] as const,
   apiVersion, id, version, quotaSource, legacyProfile: true, name: 'Antigravity', mode: 'local', url: '',
   link: 'https://antigravity.google/download', metaKey: 'antigravity', contextWindow: 1_048_576,
   logo, badge: { ...waterBadge, logo: antigravityOutline }, copy,

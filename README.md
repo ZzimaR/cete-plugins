@@ -18,7 +18,7 @@ Open **Plugins → Marketplace** in Cete, review a template and confirm installa
 
 Enter secrets only in Cete's credential fields. A local program runs as your OS user. Only run trusted packages from protected locations.
 
-[ChatGPT](plans/chatgpt) and [Antigravity](plans/antigravity) ship as separate trusted plan packages. In a compatible Cete release, choose **Plugins → Marketplace**, open the plan, select **Install**, then sign in or connect. Existing profiles are recognized automatically. Disconnect or sign out of all accounts to uninstall. Each package supplies its own sign-in flow, models, localized text, logo and animated quota badge. The online template index distributes JSON only.
+[ChatGPT](plans/chatgpt) and [Antigravity](plans/antigravity) are signed packages downloaded on demand. See the [UI SDK and publishing guide](plans/README.md). In a compatible Cete release, choose **Plugins → Marketplace**, open the plan, select **Install**, then sign in or connect. Installation recognizes existing profile files. Disconnect or sign out of all accounts to uninstall. Each package supplies its own sign-in flow, models, localized text, logo and animated quota badge. The online template index distributes JSON only.
 
 ## 简体中文
 
@@ -38,4 +38,4 @@ Enter secrets only in Cete's credential fields. A local program runs as your OS 
 
 密钥只填在 Cete 的凭据输入框中。本地程序以当前系统用户的身份运行，请只使用可信且位于受保护目录中的程序。
 
-[ChatGPT](plans/chatgpt) 和 [Antigravity](plans/antigravity) 分别打包成受信任的订阅插件。使用支持这些插件的 Cete 版本，在「插件 → 插件市场」打开方案，选择「安装」，再登录或连接。升级时自动识别旧配置。断开连接或退出全部账号后可卸载。每个插件自带登录流程、模型、双语文案、标志和用量动画。在线模板索引只分发 JSON。参见[贡献指南](CONTRIBUTING.md#简体中文)。
+[ChatGPT](plans/chatgpt) 和 [Antigravity](plans/antigravity) 均为按需下载的签名插件。参阅 [UI SDK 与发布指南](plans/README.md#简体中文)。使用支持这些插件的 Cete 版本，在「插件 → 插件市场」打开方案，选择「安装」，再登录或连接。安装后识别旧配置。断开连接或退出全部账号后可卸载。每个插件自带登录流程、模型、双语文案、标志和用量动画。在线模板索引只分发 JSON。参见[贡献指南](CONTRIBUTING.md#简体中文)。

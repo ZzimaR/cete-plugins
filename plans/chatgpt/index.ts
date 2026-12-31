@@ -60,6 +60,6 @@ function windows(result: unknown) {
 }
 
 export const chatgpt = {
-  apiVersion: 1, id: 'chatgpt', version: '2.0.0', quotaSource: 'codex',
+  apiVersion: 1, id: 'chatgpt', version: '3.0.0', quotaSource: 'codex',
   quota: windows, models: listedModels, stream: responses, checkSession,
 } as const satisfies PlanAdapter & { models: typeof listedModels; stream: typeof responses; checkSession: typeof checkSession }

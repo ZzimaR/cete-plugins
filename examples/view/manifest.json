@@ -1,0 +1,16 @@
+{
+  "apiVersion": 1,
+  "id": "sample_view",
+  "name": "Counter",
+  "version": "1.0.0",
+  "mode": "view",
+  "views": [
+    "page",
+    "panel",
+    "dialog"
+  ],
+  "description": {
+    "en": "A counter that lives only while the view is open.",
+    "zh": "仅在界面打开时保留数值的计数器。"
+  }
+}

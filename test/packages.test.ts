@@ -21,6 +21,10 @@ test('independent packages contain the declared runtime, localized copy and opt-
     const entry = join(output, manifest.id + '.cjs')
     assert.equal(file, manifest.id + '.json')
     assert.equal(createHash('sha256').update(readFileSync(entry)).digest('hex'), sha256)
+    const view = readFileSync(join(output, manifest.id + '.view.js'), 'utf8')
+    assert.match(view, /cete\.view\.v1/)
+    assert.doesNotMatch(view, /require\(|ceteDesktop|node:|innerHTML/)
+    assert.ok(manifest.views.length > 0)
     const plugin = load(entry)
     assert.deepEqual(plugin.manifest, manifest)
     assert.equal(plugin.quota.source, manifest.quotaSource)
@@ -34,4 +38,14 @@ test('independent packages contain the declared runtime, localized copy and opt-
       assert.doesNotMatch(manifest.badge.staticImage, /@keyframes|<script/)
     }
   }
+})
+
+test('an independent view needs only a manifest and browser entry point', async t => {
+  const builder = '../scripts/build.mjs'
+  const { buildView } = await import(builder)
+  const output = mkdtempSync(join(tmpdir(), 'view-build-'))
+  t.after(() => rmSync(output, { recursive: true, force: true }))
+  await buildView(join(import.meta.dirname, '../examples/view'), output)
+  assert.deepEqual(readdirSync(output).sort(), ['sample_view.json', 'sample_view.view.js'])
+  assert.match(readFileSync(join(output, 'sample_view.view.js'), 'utf8'), /cete\.view\.v1/)
 })

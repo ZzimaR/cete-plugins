@@ -1,1 +1,4 @@
 * text=auto eol=lf
+channel/*.gz binary
+channel/index.json text eol=lf
+publisher.pem text eol=lf
