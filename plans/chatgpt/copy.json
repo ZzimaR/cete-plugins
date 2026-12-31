@@ -1,0 +1,66 @@
+{
+  "uses": {
+    "en": "Uses your ChatGPT plan",
+    "zh": "使用 ChatGPT 方案额度"
+  },
+  "welcomeTitle": {
+    "en": "You're using your ChatGPT plan",
+    "zh": "正在使用你的 ChatGPT 方案"
+  },
+  "welcome": {
+    "en": "With a ChatGPT model, eligible requests use the usage or credits in your plan. You can manage usage in ChatGPT settings.",
+    "zh": "选用 ChatGPT 模型时，符合条件的请求会使用方案里的额度或积分。你可以在 ChatGPT 设置中管理用量。"
+  },
+  "title": {
+    "en": "Use your ChatGPT plan",
+    "zh": "使用你的 ChatGPT 方案"
+  },
+  "source": {
+    "en": "Read from the Codex app on this computer.",
+    "zh": "数据读取自本机 Codex 应用。"
+  },
+  "empty": {
+    "en": "Nothing to show yet. Install the Codex app and sign in to the same account to see your limits here.",
+    "zh": "还没有读到余量。安装 Codex 应用并登录同一个账号后，这里会显示。"
+  },
+  "summary": {
+    "en": "Chat with your ChatGPT plan and see what is left of it.",
+    "zh": "用你的 ChatGPT 方案对话，并查看剩余额度。"
+  },
+  "short": {
+    "en": "Chat with your ChatGPT plan.",
+    "zh": "用你的 ChatGPT 方案对话。"
+  },
+  "modelInfo": {
+    "en": "ChatGPT models appear in the model list. Requests use the limits or credits of your plan.",
+    "zh": "ChatGPT 的模型会出现在模型列表里，请求使用方案的额度或积分。"
+  },
+  "limitNote": {
+    "en": " The numbers come from the Codex app on this computer, so sign in to the same account there.",
+    "zh": "数字来自本机的 Codex 应用，请在那里登录同一个账号。"
+  },
+  "fallback": {
+    "en": "ChatGPT requests in Cete use this plan. See what is left in ChatGPT settings.",
+    "zh": "Cete 中的 ChatGPT 请求使用这份额度。余量请在 ChatGPT 设置中查看。"
+  },
+  "local": {
+    "en": "Signed out locally. Remote revocation was not confirmed. Disconnect in ChatGPT settings.",
+    "zh": "已在本机退出。远端撤销未确认，可在 ChatGPT 设置中断开连接。"
+  },
+  "storage": {
+    "en": "Could not read or save your ChatGPT sign-in. Check secure storage and file permissions.",
+    "zh": "无法读取或保存 ChatGPT 登录信息。请检查系统密钥存储和文件权限。"
+  },
+  "exchange": {
+    "en": "Could not get a ChatGPT access token. Check your connection and sign in again.",
+    "zh": "无法获取 ChatGPT 访问令牌。请检查网络后重新登录。"
+  },
+  "identity": {
+    "en": "Could not verify your ChatGPT account. Check your system clock and sign in again with the same account.",
+    "zh": "无法验证 ChatGPT 账号。请检查系统时间，并用同一账号重新登录。"
+  },
+  "button": {
+    "en": "Continue with ChatGPT",
+    "zh": "Continue with ChatGPT"
+  }
+}

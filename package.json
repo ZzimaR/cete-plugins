@@ -6,6 +6,7 @@
   "type": "module",
   "repository": "https://github.com/ZzimaR/cete-plugins",
   "scripts": {
+    "build": "node scripts/package.mjs",
     "market:build": "node scripts/market.mjs",
     "market:check": "node scripts/market.mjs --check",
     "verify": "node scripts/market.mjs --check && pnpm --dir ../../.. exec tsc -p apps/desktop/official/tsconfig.json && node --test test/*.test.ts"

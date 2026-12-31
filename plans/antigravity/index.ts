@@ -1,7 +1,12 @@
-import type { AntigravityAction, AntigravityModel, AntigravityResult, AntigravityState, QuotaWindow } from '@cete/contracts/desktop.ts'
-import { validModel } from '@cete/contracts/providers.ts'
+import type { LocalAction as AntigravityAction, LocalStatus } from '../sdk.ts'
+import type { QuotaWindow } from '@cete/contracts/desktop.ts'
+import type { HarnessModel as AntigravityModel } from '@cete/contracts/plugins.ts'
+import { validModel, type ProviderId } from '@cete/contracts/providers.ts'
 import { contextWindow, effortNames, type Effort } from '@cete/contracts/reasoning.ts'
 import { quotaLabel, type GroupModels, type PlanAdapter, type ProfileStore } from '../sdk.ts'
+
+type AntigravityState = { connected: boolean; models: AntigravityModel[] }
+type AntigravityResult = { state: AntigravityState; status: LocalStatus }
 
 const effortOrder = Object.keys(effortNames) as Effort[]
 const authFailurePattern = /not\s+(?:signed|logged)\s+in|unauthenticated|login\s+required|sign\s+in|unauthorized|no\s+active\s+account|credentials/i
@@ -36,7 +41,7 @@ export function antigravityWindows(response: unknown): QuotaWindow[] | undefined
 }
 
 export const antigravity = {
-  apiVersion: 1, id: 'antigravity', version: '1.0.0', quotaSource: 'antigravity',
+  apiVersion: 1, id: 'antigravity', version: '2.0.0', quotaSource: 'antigravity',
   quota: antigravityWindows,
   models: parseAntigravityModels,
   needsLogin: (text: string) => authFailurePattern.test(text),
@@ -69,17 +74,17 @@ function sanitizeStored(raw: unknown): Stored {
   const models: AntigravityModel[] = []
   if (Array.isArray(data.models)) {
     for (const item of data.models) {
-      if (!item || typeof item !== 'object' || typeof item.slug !== 'string' || !validModel('antigravity', item.slug)) continue
+      if (!item || typeof item !== 'object' || typeof item.slug !== 'string' || !validModel('antigravity' as ProviderId, item.slug)) continue
       const efforts = Array.isArray(item.efforts)
         ? item.efforts.filter((e): e is Effort => typeof e === 'string' && effortOrder.includes(e as Effort))
         : undefined
       const variants = item.variants && typeof item.variants === 'object'
-        ? Object.fromEntries(Object.entries(item.variants).filter(([k, v]) => effortOrder.includes(k as Effort) && typeof v === 'string' && validModel('antigravity', v))) as Partial<Record<Effort, string>>
+        ? Object.fromEntries(Object.entries(item.variants).filter(([k, v]) => effortOrder.includes(k as Effort) && typeof v === 'string' && validModel('antigravity' as ProviderId, v))) as Partial<Record<Effort, string>>
         : undefined
       const defaultEffort = typeof item.defaultEffort === 'string' && effortOrder.includes(item.defaultEffort as Effort)
         ? item.defaultEffort as Effort : undefined
       const window = Number.isSafeInteger(item.contextWindow) && Number(item.contextWindow) > 0
-        ? Number(item.contextWindow) : contextWindow('antigravity', item.slug)
+        ? Number(item.contextWindow) : contextWindow('plugin:acp', item.slug) ?? 1_048_576
       models.push({
         slug: item.slug,
         name: typeof item.name === 'string' && item.name.trim() ? item.name.trim() : item.slug,

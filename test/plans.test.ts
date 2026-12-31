@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { AntigravityAccounts, plans } from '../plans/index.ts'
+import { AntigravityAccounts, antigravity } from '../plans/antigravity/index.ts'
+import { chatgpt } from '../plans/chatgpt/index.ts'
+
+const plans = { chatgpt, antigravity }
 
 test('adapters have stable ids and distinct quota sources', () => {
   const sources = new Set<string>()

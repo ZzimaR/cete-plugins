@@ -1,6 +1,7 @@
 import { readEffortInfo } from '@cete/contracts/reasoning.ts'
-import { FAST_TIER, type ChatGPTState, type QuotaWindow } from '@cete/contracts/desktop.ts'
-import { validModel } from '@cete/contracts/providers.ts'
+import type { AccountState as ChatGPTState } from '../sdk.ts'
+import { FAST_TIER, type QuotaWindow } from '@cete/contracts/desktop.ts'
+import { validModel, type ProviderId } from '@cete/contracts/providers.ts'
 import { quotaLabel, type PlanAdapter } from '../sdk.ts'
 import { checkSession, responses } from './responses.ts'
 
@@ -12,7 +13,7 @@ function positiveWindow(value: unknown): number | undefined {
 export function listedModels(catalog: unknown): ChatGPTState['models'] {
   const { models } = catalog as { models: { slug: string; display_name?: unknown; description?: unknown; visibility: string
     service_tiers?: unknown; context_window?: unknown; max_context_window?: unknown; effective_context_window?: unknown; input_token_limit?: unknown }[] }
-  return models.filter(m => m.visibility === 'list' && validModel('chatgpt', m.slug)).map(m => {
+  return models.filter(m => m.visibility === 'list' && validModel('chatgpt' as ProviderId, m.slug)).map(m => {
     const window = positiveWindow(m.context_window) ?? positiveWindow(m.max_context_window)
       ?? positiveWindow(m.effective_context_window) ?? positiveWindow(m.input_token_limit)
     return {
@@ -59,6 +60,6 @@ function windows(result: unknown) {
 }
 
 export const chatgpt = {
-  apiVersion: 1, id: 'chatgpt', version: '1.0.0', quotaSource: 'codex',
+  apiVersion: 1, id: 'chatgpt', version: '2.0.0', quotaSource: 'codex',
   quota: windows, models: listedModels, stream: responses, checkSession,
 } as const satisfies PlanAdapter & { models: typeof listedModels; stream: typeof responses; checkSession: typeof checkSession }

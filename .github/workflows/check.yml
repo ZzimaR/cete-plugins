@@ -29,3 +29,10 @@ jobs:
           path: apps/desktop/official
           persist-credentials: false
       - run: pnpm --dir apps/desktop/official run verify
+      - run: pnpm --dir apps/desktop/official run build
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'push'
+        with:
+          name: cete-plans
+          path: apps/desktop/official/out/cete-plans/
+          if-no-files-found: error

@@ -1,4 +1,3 @@
-import { plans } from '../plans/index.ts'
 import { isDeepStrictEqual } from 'node:util'
 import { createHash } from 'node:crypto'
 import { lstatSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
@@ -9,6 +8,8 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 // Use the exact same parser as the desktop installer, including its secret checks.
 const desktop = process.env.CETE_ROOT ? resolve(process.env.CETE_ROOT, 'apps/desktop') : dirname(root)
 const { bundle } = await import(pathToFileURL(join(desktop, 'src/extensions/packages.ts')).href)
+const reserved = new Set(readdirSync(join(root, 'plans'), { withFileTypes: true })
+  .filter(item => item.isDirectory()).map(item => item.name))
 const marketDir = join(root, 'market')
 const indexPath = join(marketDir, 'index.json')
 const checkOnly = process.argv.includes('--check')
@@ -25,7 +26,7 @@ for (const entry of entries) {
   const raw = readFileSync(manifestPath)
   const parsed = JSON.parse(raw.toString('utf8').replace(/^\uFEFF/, ''))
   const plugin = bundle(parsed)
-  if (parsed.schemaVersion !== 1 || Object.hasOwn(plans, plugin.id)) throw Error('Invalid template ' + entry.name)
+  if (parsed.schemaVersion !== 1 || reserved.has(plugin.id)) throw Error('Invalid template ' + entry.name)
   for (const field of Object.keys(parsed)) {
     const value = field === 'homepage' ? new URL(parsed.homepage).href : parsed[field]
     if (!Object.hasOwn(plugin, field) || !isDeepStrictEqual(value, plugin[field])) {

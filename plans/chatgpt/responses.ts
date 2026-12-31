@@ -1,9 +1,10 @@
 import { contextOverflow, type Chunk, type Input } from '@cete/core/runtime/model.ts'
 import { providerUsage } from '@cete/core/turns/telemetry.ts'
-import { CHATGPT_LIMIT, FAST_TIER } from '@cete/contracts/desktop.ts'
+import { FAST_TIER } from '@cete/contracts/desktop.ts'
 import type { Effort } from '@cete/contracts/reasoning.ts'
 import type { SendRequest, StreamParser } from '../sdk.ts'
 
+export const CHATGPT_LIMIT = 'ChatGPT 方案或此应用的用量已达上限'
 export type ChatGPTSession = { controller: AbortController; retryAt?: number }
 type Fault = { code?: string; resets_at?: number; resets_in_seconds?: number }
 type Event = {
